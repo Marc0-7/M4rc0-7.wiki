@@ -70,7 +70,8 @@ In JavaScript ci sono diversi tipi di dati tra cui:
 
 - Oggetti e simboli
 
-### L'operatore typeof --> da in ritorno il tipo del valore che gli viene fornito
+### L'operatore typeof      
+Da in ritorno il tipo del valore che gli viene fornito, ad esempio:
 
   typeof undefined // "undefined"
 
