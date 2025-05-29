@@ -278,6 +278,45 @@ Il confronto con con valori di diverso tipo avviene perché i tipi vengono conve
 
 Per approfondimenti visitare https://javascript.info/comparison#comparison-of-different-types
 
+# Operatori logici
+In JS gli operatori hanno un uso più ampio rispetto a c++ poiché possono essere usati in diversi contesti come assegnazioni, funzioni, condizioni, ecc...
+
+### || (OR) 
+Ritorna true se almeno un valore è positivo
+
+  - esempio:
+
+    alert( true || true );   // true
+
+    alert( false || true );  // true
+
+    alert( true || false );  // true
+
+    alert( false || false ); // false
+
+### && (AND) 
+Ritorna true se tutti i valori sono positivi
+
+  - esempio:
+ 
+    alert( true && true );   // true
+
+    alert( false && true );  // false
+
+    alert( true && false );  // false 
+
+    alert( false && false ); // false
+
+### ! (NOT)
+Ritorna il valore booleano opposto
+
+  - esempio:
+
+    alert( !true ); // false
+
+    alert( !0 ); // true
+
+
 # Costrutto di selezione "If"
 
 In JS il costrutto è quasi identico a quello in c++
