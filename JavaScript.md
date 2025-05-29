@@ -2,7 +2,7 @@
 
   Fa apparire un pop up
 
-### Variabili 
+# Variabili 
 
 - Dichiarazione variabili (numeriche e stringhe)                                                         
 
@@ -28,7 +28,7 @@
 
   //commento
 
-### Tipi di dati
+# Tipi di dati
 
 In JavaScript ci sono diversi tipi di dati tra cui:
 
@@ -69,4 +69,25 @@ In JavaScript ci sono diversi tipi di dati tra cui:
     let n1 = undefined;
 
 - Oggetti e simboli
-   
+
+### L'operatore typeof --> da in ritorno il tipo del valore che gli viene fornito
+
+  typeof undefined // "undefined"
+
+  typeof 0 // "number"
+
+  typeof 10n // "bigint"
+
+  typeof true // "boolean"
+
+  typeof "foo" // "string"
+
+  typeof Symbol("id") // "symbol"
+
+  typeof Math // "object"  (1)
+
+  typeof null // "object"  (2)
+
+  typeof alert // "function"  (3)
+
+  
