@@ -147,4 +147,105 @@ Per esempio un operazione matematica converte automaticamente una stringa (per e
 
   Valori che sono intuitivamente nulli come NaN, unknown, 0, null, undefined o stringhe vuote sono automaticamente convertite come 0.
   Tutti gli altri valori vengono convertiti con 1.
+
+# Operazioni matematiche
+
+- Le operazioni matematiche in JS sono uguale a quelle che si imparano a scuola, ecco alcuni esempi:
+
+  - let x = 1, y = 3;
+
+    alert( y - x ); // 2, sottrazione
+
+  - let x = 1;
+
+    x = -x;
+
+    alert( x ); // -1, negazione
+
+### Operatori aritmetici
++     --> Addizione 
+
+-     --> Sottrazione 
+
+*     --> Moltiplicazione 
+
+/     --> Divisione 
+
+%     --> Modulo 
+
+**    --> Esponenziale
+
+## Concatenazione di stringhe e operatore +
+- Usando l'operatore + si possono concatenare stringhe.
+
+  - let s = "my" + "string";
+
+    alert(s); // mystring
+
+- Se uno dei valori è una stringa l'altro viene convertito in stringa
+
+  - alert( '1' + 2 ); // "12"
+
+    alert( 2 + '1' ); // "21"
+
+- L'operatora concatena e somma i valori uno dopo l'altro, questo può creare confusione
+
+  - alert(2 + 2 + '1' ); // "41"
+
+  - alert('1' + 2 + 2); // "122"
+
+- Questo vale solo per l'operatore somma, tutto gli altri operatori convertono la stringa in numero
+
+### Operatore + con numeri e non numeri
+Normalmente se posto davanti a una variabile numerica non ha effetto ma se la variabile non è un numero esso verrà convertito automaticamente
+  - let x = -3;
+    alert(+x) // "-3" in uscita
+
+  - let x = true;
+    alert(x); // 1 in uscita
+
+### Operatori di assegnazione
+
+Gli operatori di assegnazione sono molto simili a quelli su c++:
+
+=     --> Assegnazione semplice
+
++=    --> Aggiunta di un valore 
+
+-=    --> Sottrazione di un valore 
+
+*=    --> Moltiplicazione per un valore 
+
+/=    --> Divisione per un valore 
+
+%=    --> Modulo di un valore 
+
+++    --> incremento //ha altri utilizzi particolari che non considererò
+
+--    -->decremento  //ha altri utilizzi particolari che non considererò
+
+- Spesso anche gli operatori di assegnazione creano confusione ma capire come funziona è abbastanza semplice, ecco un paio di esempi:
+
+  - let a = 1;
+
+    let b = 2;
+
+    let c = 3 - (a = b + 1); //viene eseguita prima l'assegnazione all'interno della parentesi
+
+    alert( a ); // 3
+
+    alert( c ); // 0
+
+   - Le assegnazioni si possono anche concatenare anche se per una questione di leggibilità del codice si preferisce separare:
+
+     let a, b, c;
+
+     a = b = c = 2 + 2; // viene eseguito da destra verso sinistra, prima 2 + 2 = 4, poi c = 4, poi b = c che vale 4 e così via...
+
+     alert( a ); // 4
+
+     alert( b ); // 4
+ 
+     alert( c ); // 4
+ 
   
