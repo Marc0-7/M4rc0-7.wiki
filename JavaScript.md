@@ -89,4 +89,7 @@ Da in ritorno il tipo del valore che gli viene fornito, ad esempio:
 
   typeof alert // "function"
 
+# Interazioni (alert prompt, confirm)
+
+
   
