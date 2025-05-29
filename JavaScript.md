@@ -163,17 +163,17 @@ Per esempio un operazione matematica converte automaticamente una stringa (per e
     alert( x ); // -1, negazione
 
 ### Operatori aritmetici
-+     --> Addizione 
+Addizione +
 
--     --> Sottrazione 
+Sottrazione -
 
-*     --> Moltiplicazione 
+Moltiplicazione *
 
-/     --> Divisione 
+Divisione /
 
-%     --> Modulo 
+Modulo %
 
-**    --> Esponenziale
+Esponenziale **
 
 ### Concatenazione di stringhe e operatore +
 - Usando l'operatore + si possono concatenare stringhe.
@@ -208,21 +208,27 @@ Normalmente se posto davanti a una variabile numerica non ha effetto ma se la va
 
 Gli operatori di assegnazione sono molto simili a quelli su c++:
 
-=     --> Assegnazione semplice
+Assegnazione semplice =
 
-+=    --> Aggiunta di un valore 
+Aggiunta di un valore +=
 
--=    --> Sottrazione di un valore 
+Sottrazione di un valore -=
 
-*=    --> Moltiplicazione per un valore 
+Moltiplicazione per un valore *=
 
-/=    --> Divisione per un valore 
+Divisione per un valore /=
 
-%=    --> Modulo di un valore 
+Modulo di un valore %=
 
-++    --> incremento //ha altri utilizzi particolari che non considererò
+Incremento ++
 
---    -->decremento  //ha altri utilizzi particolari che non considererò
+//ha altri utilizzi particolari che non considererò
+
+Decremento --
+
+//ha altri utilizzi particolari che non considererò
+
+***
 
 - Spesso anche gli operatori di assegnazione creano confusione ma capire come funziona è abbastanza semplice, ecco un paio di esempi:
 
@@ -250,15 +256,15 @@ Gli operatori di assegnazione sono molto simili a quelli su c++:
 
 # Operazioni di confronto
 ### Operatori di confronto
-== Uguale
+Uguale ==
 
-!= Diverso
+Diverso !=
 
-> Maggiore
+Maggiore >
 
-< Minore
+Minore <
 
->= Maggiore uguale
+Maggiore uguale >=
 
-<= Minore uguale
+Minore uguale <=
  
