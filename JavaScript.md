@@ -339,4 +339,44 @@ let ora = 18;
 
 let messaggio = (ora < 20) ? "Buonasera" : "Buongiorno";
 
- 
+# Costrutti "while", "do-while" e "for"
+Questi tre costrutti servono per ripetere istruzioni quando necessario.
+
+La costruzione è identica a quella in c++
+
+***
+
+while(condizione)
+
+{...}
+
+***
+
+do
+
+{...}
+
+while(condizione);
+
+***
+
+for(variabile_di_partenza; condizione; incremento)
+
+{...}
+
+  - la variabile di partenza può essere dichiarata o inserita se già esistente
+
+*** 
+
+- Si può fermare il ciclo prima usando l'istruzione:
+
+  break;
+
+- Si può skippare il contenuto successivo del costrutto usando l'istruzione:
+
+  continue;
+
+  permette di skippare il contenuto ripartendo da dove ci si è fermati nel ciclo
+
+***
+Per esempi visitare: https://javascript.info/while-for
