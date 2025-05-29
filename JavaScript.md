@@ -175,7 +175,7 @@ Per esempio un operazione matematica converte automaticamente una stringa (per e
 
 **    --> Esponenziale
 
-## Concatenazione di stringhe e operatore +
+### Concatenazione di stringhe e operatore +
 - Usando l'operatore + si possono concatenare stringhe.
 
   - let s = "my" + "string";
@@ -247,5 +247,18 @@ Gli operatori di assegnazione sono molto simili a quelli su c++:
      alert( b ); // 4
  
      alert( c ); // 4
+
+# Operazioni di confronto
+### Operatori di confronto
+== Uguale
+
+!= Diverso
+
+> Maggiore
+
+< Minore
+
+>= Maggiore uguale
+
+<= Minore uguale
  
-  
