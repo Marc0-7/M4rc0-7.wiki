@@ -88,11 +88,24 @@ Da in ritorno il tipo del valore che gli viene fornito, ad esempio:
 # Interazioni (alert prompt, confirm)
 
 ## Alert
-Mostra un messaggio contenente quello che sta all'interno delle parentesi finché non si preme "OK"
+Funzione che mostra un messaggio contenente quello che sta all'interno delle parentesi finché non si preme "OK"
 
   - alert("Ciao");  //mostra ciao
 
-## prompt
+## Prompt
+Funzione che mostra il messaggio dato in input (e un valore di partenza opzionale) finché non si da un valore in input.
 
+Il valore può essere salvato in una variabile.
+
+  - let eta = prompt(quanti anni hai?, 20);
+    alert(eta);
+
+## Confirm
+Funzione che mostra il messaggio dato in input finché non si decide di premere "OK" (true) o "cancel" (false).
+
+Il valore booleano può essere salvato in una variabile.
+
+  - let boss = confirm(sei nboss?);
+    alert(boss);
 
   
