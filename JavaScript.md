@@ -258,7 +258,11 @@ Decremento --
 ### Operatori di confronto
 Uguale ==
 
+Uguale sia per valore che per tipo ===
+
 Diverso !=
+
+Diverso sia per valore che per tipo !==
 
 Maggiore >
 
@@ -267,4 +271,10 @@ Minore <
 Maggiore uguale >=
 
 Minore uguale <=
+
+***
+
+Il confronto con con valori di diverso tipo avviene perché i tipi vengono convertiti in numeri.
+
+Per approfondimenti visitare https://javascript.info/comparison#comparison-of-different-types
  
