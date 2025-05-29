@@ -1,7 +1,3 @@
-- alert ("Ciao")
-
-  Fa apparire un pop up
-
 # Variabili 
 
 - Dichiarazione variabili (numeriche e stringhe)                                                         
@@ -91,7 +87,8 @@ Da in ritorno il tipo del valore che gli viene fornito, ad esempio:
 
 # Interazioni (alert prompt, confirm)
 
-## Alert --> mostra un messaggio contenente quello che sta all'interno delle parentesi finché non si preme "OK"
+## Alert
+Mostra un messaggio contenente quello che sta all'interno delle parentesi finché non si preme "OK"
 
   - alert("Ciao");  //mostra ciao
 
