@@ -91,5 +91,11 @@ Da in ritorno il tipo del valore che gli viene fornito, ad esempio:
 
 # Interazioni (alert prompt, confirm)
 
+## Alert --> mostra un messaggio contenente quello che sta all'interno delle parentesi finché non si preme "OK"
+
+  - alert("Ciao");  //mostra ciao
+
+## prompt
+
 
   
