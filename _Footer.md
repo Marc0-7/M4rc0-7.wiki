@@ -1,4 +1,4 @@
 ***
-Wiki che prende ispirazione da javascript.info
+Wiki che prende ispirazione da https://javascript.info
 
 visitare il sito per maggiori informazioni 
