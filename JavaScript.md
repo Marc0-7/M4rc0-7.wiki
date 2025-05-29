@@ -277,4 +277,22 @@ Minore uguale <=
 Il confronto con con valori di diverso tipo avviene perché i tipi vengono convertiti in numeri.
 
 Per approfondimenti visitare https://javascript.info/comparison#comparison-of-different-types
+
+# Costrutto di selezione "If"
+
+In JS il costrutto è quasi identico a quello in c++
+***
+If("condizione")
+
+{...}
+***
+
+- Ovviamente è possibile inserire "else" o "if-else" in base al tipo di problema
+
+### Può essere usato "?" e ":" per abbreviare il cotrutto
+
+let ora = 18;
+
+let messaggio = (ora < 20) ? "Buonasera" : "Buongiorno";
+
  
