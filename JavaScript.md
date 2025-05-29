@@ -316,6 +316,11 @@ Ritorna il valore booleano opposto
 
     alert( !0 ); // true
 
+# Altri operatori
+
+Per maggiori approfondimenti visitare:
+
+https://javascript.info/nullish-coalescing-operator
 
 # Costrutto di selezione "If"
 
