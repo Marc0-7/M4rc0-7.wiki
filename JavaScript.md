@@ -380,3 +380,31 @@ for(variabile_di_partenza; condizione; incremento)
 
 ***
 Per esempi visitare: https://javascript.info/while-for
+
+# Costrutto "switch"
+Il costrutto switch è identico a quello in c++
+
+***
+switch(x) 
+
+{
+
+  case 1:
+    {...}
+
+    break;
+
+  case 2:
+    {...}
+
+    break;
+
+  default:
+    {...}
+
+}
+***
+- come in c++ i case possono essere raggruppati
+
+- il tipo delle variabili conta
+ 
