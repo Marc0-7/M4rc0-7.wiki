@@ -77,18 +77,16 @@ Da in ritorno il tipo del valore che gli viene fornito, ad esempio:
 
   typeof 0 // "number"
 
-  typeof 10n // "bigint"
-
   typeof true // "boolean"
 
   typeof "foo" // "string"
 
   typeof Symbol("id") // "symbol"
 
-  typeof Math // "object"  (1)
+  typeof Math // "object"
 
-  typeof null // "object"  (2)
+  typeof null // "object"
 
-  typeof alert // "function"  (3)
+  typeof alert // "function"
 
   
