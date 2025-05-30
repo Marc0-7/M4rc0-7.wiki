@@ -3,6 +3,14 @@ Ci sono diversi modi per farlo ma io preferisco linkarlo nel head usando il tag 
 
 > <script src="script.js" defer></script>
 
+### L'uso di strict
+Usando questa istruzione all'inizio del codice si disabilitano alcune caratteristiche di JS e si rende il codice più "moderno".
+
+> 'use strict';
+
+### I commenti
+Qualsiasi cosa scritta dopo "//" sarà considerato commento in quella riga.
+
 # Variabili 
 
 - Dichiarazione variabili (numeriche e stringhe)                                                         
@@ -21,13 +29,11 @@ Ci sono diversi modi per farlo ma io preferisco linkarlo nel head usando il tag 
 
       n2 = 4, messaggio = "namocuu";
 
+    - È possibile dichiarare variabili usando "var" anche se non si usa più 
+
 - Dichiarazione costanti
 
   const PIGRECO = 3.14;
-
-- Commenti --> tutto ciò che sta dopo //
-
-  //commento
 
 # Tipi di dati
 
@@ -455,3 +461,34 @@ Si possono passare dati dentro una funzione usando all'interno dei parametri
 
 > alert( result ); // 3
 ***
+Una funzione con return vuoto o con nulla all'interno da in uscita "undefined"
+***
+> function doNothing() { /* nulla */ }
+
+> alert( doNothing() === undefined ); // true
+***
+Una funzione può essere scritta sotto forma di espressione
+***
+> let sum = function(a, b) 
+
+> {
+
+>  let result = a + b;
+
+>  return result;
+
+> };
+***
+È possibile abbreviare una funzione usando una freccia "=>" se deve dare un valore in ritorno in modo immediato (ad esempio per espressioni matematiche).
+***
+> let sum = (a, b) => a + b;
+
+> alert(sum(3, 2)); //5 
+***
+È possibile approfondire le funzioni su:
+
+> https://javascript.info/function-expressions
+
+> https://javascript.info/arrow-functions-basics
+
+per una questione di una complessa leggibilità del codice preferisco saltare questi concetti sulle funzioni.
