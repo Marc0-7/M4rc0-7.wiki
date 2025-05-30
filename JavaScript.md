@@ -1,3 +1,8 @@
+# Linkare il file ad uno HTML
+Ci sono diversi modi per farlo ma io preferisco linkarlo nel head usando il tag script e defer (carica dopo il file JS per evitare lag al caricamento della pagina)
+
+> <script src="script.js" defer></script>
+
 # Variabili 
 
 - Dichiarazione variabili (numeriche e stringhe)                                                         
@@ -69,35 +74,35 @@ In JavaScript ci sono diversi tipi di dati tra cui:
 ### L'operatore typeof      
 Da in ritorno il tipo del valore che gli viene fornito, ad esempio:
 
-  typeof undefined // "undefined"
+  > typeof undefined // "undefined"
 
-  typeof 0 // "number"
+  > typeof 0 // "number"
 
-  typeof true // "boolean"
+  > typeof true // "boolean"
 
-  typeof "foo" // "string"
+  > typeof "foo" // "string"
 
-  typeof Symbol("id") // "symbol"
+  > typeof Symbol("id") // "symbol"
 
-  typeof Math // "object"
+  > typeof Math // "object"
 
-  typeof null // "object"
+  > typeof null // "object"
 
-  typeof alert // "function"
+  > typeof alert // "function"
 
 # Interazioni (alert prompt, confirm)
 
 ### Alert
 Funzione che mostra un messaggio contenente quello che sta all'interno delle parentesi finché non si preme "OK"
 
-  - alert("Ciao");  //mostra ciao
+  > alert("Ciao");  //mostra ciao
 
 ### Prompt
 Funzione che mostra il messaggio dato in input (e un valore di partenza opzionale) finché non si da un valore in input.
 
 Il valore può essere salvato in una variabile.
 
-  - let eta = prompt(quanti anni hai?, 20);
+  > let eta = prompt(quanti anni hai?, 20);
     alert(eta);
 
 ### Confirm
@@ -105,7 +110,7 @@ Funzione che mostra il messaggio dato in input finché non si decide di premere 
 
 Il valore booleano può essere salvato in una variabile.
 
-  - let boss = confirm(sei nboss?);
+  > let boss = confirm(sei nboss?);
     alert(boss);
 
 # Conversioni
@@ -163,17 +168,17 @@ Per esempio un operazione matematica converte automaticamente una stringa (per e
     alert( x ); // -1, negazione
 
 ### Operatori aritmetici
-Addizione +
+> Addizione, +
 
-Sottrazione -
+> Sottrazione, -
 
-Moltiplicazione *
+> Moltiplicazione, *
 
-Divisione /
+> Divisione, /
 
-Modulo %
+> Modulo, %
 
-Esponenziale **
+> Esponenziale, **
 
 ### Concatenazione di stringhe e operatore +
 - Usando l'operatore + si possono concatenare stringhe.
@@ -208,23 +213,23 @@ Normalmente se posto davanti a una variabile numerica non ha effetto ma se la va
 
 Gli operatori di assegnazione sono molto simili a quelli su c++:
 
-Assegnazione semplice =
+> Assegnazione semplice, =
 
-Aggiunta di un valore +=
+> Aggiunta di un valore, +=
 
-Sottrazione di un valore -=
+> Sottrazione di un valore, -=
 
-Moltiplicazione per un valore *=
+> Moltiplicazione per un valore, *=
 
-Divisione per un valore /=
+> Divisione per un valore, /=
 
-Modulo di un valore %=
+> Modulo di un valore, %=
 
-Incremento ++
+> Incremento, ++
 
 //ha altri utilizzi particolari che non considererò
 
-Decremento --
+> Decremento, --
 
 //ha altri utilizzi particolari che non considererò
 
@@ -256,27 +261,29 @@ Decremento --
 
 # Operazioni di confronto
 ### Operatori di confronto
-Uguale ==
+> Uguale, ==
 
-Uguale sia per valore che per tipo ===
+> Uguale sia per valore che per tipo, ===
 
-Diverso !=
+> Diverso, !=
 
-Diverso sia per valore che per tipo !==
+> Diverso sia per valore che per tipo, !==
 
-Maggiore >
+> Maggiore, >
 
-Minore <
+> Minore, <
 
-Maggiore uguale >=
+> Maggiore uguale, >=
 
-Minore uguale <=
+> Minore uguale, <=
 
 ***
 
 Il confronto con con valori di diverso tipo avviene perché i tipi vengono convertiti in numeri.
 
-Per approfondimenti visitare https://javascript.info/comparison#comparison-of-different-types
+Per approfondimenti visitare:
+
+> https://javascript.info/comparison#comparison-of-different-types
 
 # Operatori logici
 In JS gli operatori hanno un uso più ampio rispetto a c++ poiché possono essere usati in diversi contesti come assegnazioni, funzioni, condizioni, ecc...
@@ -320,7 +327,7 @@ Ritorna il valore booleano opposto
 
 Per maggiori approfondimenti visitare:
 
-https://javascript.info/nullish-coalescing-operator
+> https://javascript.info/nullish-coalescing-operator
 
 # Costrutto di selezione "If"
 
@@ -379,7 +386,9 @@ for(variabile_di_partenza; condizione; incremento)
   permette di skippare il contenuto ripartendo da dove ci si è fermati nel ciclo
 
 ***
-Per esempi visitare: https://javascript.info/while-for
+Per esempi visitare: 
+
+> https://javascript.info/while-for
 
 # Costrutto "switch"
 Il costrutto switch è identico a quello in c++
@@ -390,21 +399,13 @@ switch(x)
 {
 
   case 1:
-    {...}
-
-    break;
 
   case 2:
-    {...}
-
-    break;
 
   default:
-    {...}
 
 }
 ***
 - come in c++ i case possono essere raggruppati
 
 - il tipo delle variabili conta
- 
