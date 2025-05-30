@@ -494,3 +494,8 @@ Una funzione può essere scritta sotto forma di espressione
 > https://javascript.info/arrow-functions-basics
 
 per una questione di una complessa leggibilità del codice preferisco saltare questi concetti sulle funzioni.
+
+# Qualità del codice 
+Per debug, stile e altro visitare:
+
+> https://javascript.info/code-quality 
