@@ -333,9 +333,9 @@ Per maggiori approfondimenti visitare:
 
 In JS il costrutto è quasi identico a quello in c++
 ***
-If("condizione")
+> If("condizione")
 
-{...}
+> {...}
 ***
 
 - Ovviamente è possibile inserire "else" o "if-else" in base al tipo di problema
@@ -353,25 +353,23 @@ La costruzione è identica a quella in c++
 
 ***
 
-while(condizione)
+> while(condizione)
 
-{...}
-
-***
-
-do
-
-{...}
-
-while(condizione);
+> {...}
 
 ***
 
-for(variabile_di_partenza; condizione; incremento)
+> do
 
-{...}
+> {...}
 
-  - la variabile di partenza può essere dichiarata o inserita se già esistente
+> while(condizione);
+
+***
+
+> for(variabile_di_partenza; condizione; incremento)
+
+> {...}
 
 *** 
 
@@ -394,17 +392,23 @@ Per esempi visitare:
 Il costrutto switch è identico a quello in c++
 
 ***
-switch(x) 
+> switch(x) 
 
-{
+> {
 
-  case 1:
+> case 1:
+   
+> {...; break;}
 
-  case 2:
+> case 2:
 
-  default:
+> {...; break;}
 
-}
+> default:
+   
+> {...}
+
+> }
 ***
 - come in c++ i case possono essere raggruppati
 
@@ -416,12 +420,38 @@ Servono a richiamare gruppi di istruzioni da ripetere più volte nel programma
 Si dichiarano con "function" e nome della funzione seguiti da dai parametri tra parentesi e contenuto
 
 ***
-function nome ()
+> function nome ()
 
-{...}
+> {...}
 ***
 
 - Ogni variabile dichiarata dentro la funzione non può essere modificata fuori da essa.
 
 - Variabili dichiarate fuori dalla funzione posso essere modificare all'interno di esse.
 
+### I parametri
+
+Si possono passare dati dentro una funzione usando all'interno dei parametri
+
+***
+
+> function showMessage(t1, t2) 
+
+> { alert(t1 + ' ' + t2); }
+
+> showMessage('Namo', 'cuuu'); // Namo cuuu
+
+***
+
+### Return
+
+È possibile dare in ritorno un valore dalla funzione
+***
+> function sum(a, b)
+
+> { return a + b; }
+
+> let result = sum(1, 2);
+
+> alert( result ); // 3
+***
