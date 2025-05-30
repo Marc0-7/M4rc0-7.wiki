@@ -423,7 +423,9 @@ Il costrutto switch è identico a quello in c++
 # Le funzioni
 Servono a richiamare gruppi di istruzioni da ripetere più volte nel programma
 ### Dichiarazione
-Si dichiarano con "function" e nome della funzione seguiti da dai parametri tra parentesi e contenuto
+Si dichiarano con "function" e nome della funzione seguiti da dai parametri tra parentesi e contenuto.
+
+Possono essere dichiarate ovunque nel codice (tutte all'inizio, alla fine o in mezzo al codice in base a quando servono).
 
 ***
 > function nome ()
