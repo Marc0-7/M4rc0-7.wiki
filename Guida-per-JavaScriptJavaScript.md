@@ -409,3 +409,19 @@ switch(x)
 - come in c++ i case possono essere raggruppati
 
 - il tipo delle variabili conta
+
+# Le funzioni
+Servono a richiamare gruppi di istruzioni da ripetere più volte nel programma
+### Dichiarazione
+Si dichiarano con "function" e nome della funzione seguiti da dai parametri tra parentesi e contenuto
+
+***
+function nome ()
+
+{...}
+***
+
+- Ogni variabile dichiarata dentro la funzione non può essere modificata fuori da essa.
+
+- Variabili dichiarate fuori dalla funzione posso essere modificare all'interno di esse.
+
