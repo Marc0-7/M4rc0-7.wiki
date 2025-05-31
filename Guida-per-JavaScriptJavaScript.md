@@ -495,6 +495,42 @@ Una funzione può essere scritta sotto forma di espressione
 
 per una questione di una complessa leggibilità del codice preferisco saltare questi concetti sulle funzioni.
 
+# Vettori
+I vettori qui sono molto particolari rispetto a c++ perché in un solo vettore è possibile modificare la dimensione durante il corso del programma e contenere dati di diverso tipo (numeri interi, variabili booleane, funzioni, ecc...)
+
+> let arr = [ 'Apple', 56, true, function() { alert('hello'); } ];
+
+### Dichiarazione
+I vettori si possono dichiara in due modi:
+
+> let arr = new Array();
+
+> let arr = [];
+
+***
+
+- Aggiungere ".at(n)" al vettore, con n >= 0, permette di accedere a uno degli elementi dell'array partendo da 0 mentre con n < 0 di accederà all'array partendo dalla posizione finale.
+
+  - n >= 0
+    
+    > let x = [56, 43, 9];
+
+    > x.at(1) //43 in uscita
+
+  - n < 0
+ 
+    > let x = [56, 43, 9];
+
+    > x.at(-1) //9 in uscita
+
+- Aggiungere ".length" al vettore da in ritorno la sua dimensione.
+  
+  La dimensione dell'array non può essere dichiarata poiché dipende da quanti elementi ha all'interno.
+***
+
+### Funzioni "pop"/"push" e "shift"/"unshift"
+
+
 # Qualità del codice 
 Per debug, stile e altro visitare:
 
