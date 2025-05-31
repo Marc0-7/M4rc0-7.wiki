@@ -505,6 +505,8 @@ I vettori si possono dichiara in due modi:
 
 > let arr = new Array();
 
+  - poco usato tranne nel caso si voglia dichiarare la dimensione dall'inizio
+
 > let arr = [];
 
 ***
