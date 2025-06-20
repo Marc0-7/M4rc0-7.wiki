@@ -531,7 +531,21 @@ I vettori si possono dichiara in due modi:
 ***
 
 ### Funzioni "pop"/"push" e "shift"/"unshift"
+- La funzione "pop" rimuove l'ultimo elemento presente nel vettore
 
+ > vett.pop()
+
+- La funzione "push" aggiunge un elemento alla fine del vettore 
+
+ > vett.push(3)
+
+- La funzione "shift" rimuove il primo elemento del vettore facendo diventare il secondo il primo e così via
+
+ > vett.shift()
+
+- La funzione "unshift" aggiunge un elemento all'inizio del vettore facendo diventare il primo il secondo e così via
+
+ > vett.unshift(3)
 
 # Qualità del codice 
 Per debug, stile e altro visitare:
